@@ -110,7 +110,7 @@
 		"test": "echo \"No tests\""
 	},
 	"devDependencies": {
-		"@vscode/vsce": "^3.7.1",
+		"@vscode/vsce": "^4.1.1",
 		"clean-webpack-plugin": "^4.0.0",
 		"ts-loader": "^9.5.0",
 		"ts-node": "^10.9.1",
